@@ -1,4 +1,4 @@
-name: Build JARVIS Android APK
+- uses: android-actions/setup-android@v3
 on:
   push:
   workflow_dispatch:
